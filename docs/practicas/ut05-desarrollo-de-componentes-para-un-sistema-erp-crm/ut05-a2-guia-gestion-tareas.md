@@ -1,5 +1,7 @@
 # Guía paso a paso: módulo "Gestión de Tareas" en Odoo 17
 
+<a class="md-button md-button--primary" href="ut05-a2-guia-gestion-tareas.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 Entorno de referencia usado en esta guía:
 - Odoo 17.0 en contenedor Docker (`odoo:17.0`)
 - Carpeta de módulos personalizados montada como volumen: `./addons:/mnt/extra-addons`
