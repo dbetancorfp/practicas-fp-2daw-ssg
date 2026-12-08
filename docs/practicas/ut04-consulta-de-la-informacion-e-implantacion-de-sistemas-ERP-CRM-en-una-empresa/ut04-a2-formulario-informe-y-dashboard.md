@@ -236,7 +236,7 @@ Odoo ejecuta lógica propia en el servidor mediante **acciones de servidor**: c�
 3. En **Tipo**, pulsa **Ejecutar código**.
 4. En **Modelo**, elige `Contacto`.
 
-![Datos generales de la acción de servidor](UT04-A2-img/02-accion-servidor-datos.jpg)
+![Datos generales de la acción de servidor](./ut04-a2-img/02-accion-servidor-datos.jpg)
 
 5. En la pestaña **Código**, borra los comentarios de ejemplo y pega este código:
 
@@ -282,7 +282,7 @@ Odoo ejecuta lógica propia en el servidor mediante **acciones de servidor**: c�
    | `write(...)` | Guarda en la base de datos el total y el nivel calculados. |
    | `log(...)` | Deja constancia en **Ajustes → Técnico → Estructura de la base de datos → Registro**. |
 
-![Código de la acción de servidor](UT04-A2-img/03-accion-servidor-codigo.jpg)
+![Código de la acción de servidor](./ut04-a2-img/03-accion-servidor-codigo.jpg)
 
 6. Guarda.
 7. Pulsa **Crear acción contextual** (botón superior izquierdo). Así la acción aparece en el menú ⚙ **Acciones** de los contactos.
@@ -315,7 +315,7 @@ Odoo ejecuta lógica propia en el servidor mediante **acciones de servidor**: c�
 
 4. Guarda.
 
-![Acción planificada diaria](UT04-A2-img/04-accion-planificada.jpg)
+![Acción planificada diaria](./ut04-a2-img/04-accion-planificada.jpg)
 
 5. **Prueba:** pulsa **Ejecutar manualmente**. Odoo no muestra ningún aviso al terminar; es normal. Abre tus clientes en **Contactos** y comprueba que la pestaña **Club RetroByte** ya muestra su nivel y su total (*Tienda Pixel Canarias SL* debe aparecer como **Bronce**).
 6. Ve a **Ajustes → Técnico → Estructura de la base de datos → Registro**. Debe aparecer una línea nueva con la función `Calcular nivel Club RetroByte`. **Abre la línea** para ver el texto *Nivel Club recalculado para N contacto(s)*.
@@ -344,17 +344,17 @@ Ahora adaptamos también la interfaz **de procesos** (CE4d): un botón en la cab
 
 3. Guarda. Al recargar con F5, Odoo formatea el código en líneas más largas como en la captura:
 
-![Arquitectura final de la vista heredada](UT04-A2-img/05-vista-heredada-arquitectura.jpg)
+![Arquitectura final de la vista heredada](./ut04-a2-img/05-vista-heredada-arquitectura.jpg)
 
 4. **Prueba:** abre un cliente con pedidos (si no ves el botón, pulsa **F5**). Arriba a la izquierda aparece el botón **Calcular nivel Club**, y en el menú ⚙ **Acciones** aparece **Calcular nivel Club RetroByte**. Abre también un contacto sin pedidos y comprueba que el botón **no** aparece.
 
 > **Cuidado con el menú ⚙ Acciones:** la acción contextual aparece en **todos** los contactos (aunque el botón esté oculto). Lánzala solo sobre clientes con pedidos; si la lanzas sobre *Administrator* o un proveedor, quedará en Bronce con 0 € y aparecerá en tu tablero de la Tarea 5.
 
-![Botón en la cabecera y acción en el menú ⚙](UT04-A2-img/06-contacto-boton-y-menu-accion.jpg)
+![Botón en la cabecera y acción en el menú ⚙](./ut04-a2-img/06-contacto-boton-y-menu-accion.jpg)
 
 5. Pulsa el botón y abre la pestaña **Club RetroByte**. En la prueba de ejemplo, *Hotel Teide Mar SA* (573,54 € en pedidos confirmados) pasó a nivel **Oro**:
 
-![Nivel Oro calculado en la ficha del cliente](UT04-A2-img/07-contacto-nivel-oro.jpg)
+![Nivel Oro calculado en la ficha del cliente](./ut04-a2-img/07-contacto-nivel-oro.jpg)
 
 ---
 
@@ -401,14 +401,14 @@ Vamos a añadir al PDF de presupuestos y pedidos un aviso con el nivel del clien
    | `t-if` | Solo muestra el bloque si el cliente tiene nivel. El segundo `t-if` muestra el mensaje solo a los clientes Oro. |
    | `t-field` | Muestra el valor con su formato: el nivel aparece como «Oro», no como `oro`. |
 
-![Arquitectura de la vista QWeb heredada](UT04-A2-img/08-vista-qweb-arquitectura.jpg)
+![Arquitectura de la vista QWeb heredada](./ut04-a2-img/08-vista-qweb-arquitectura.jpg)
 
 4. Guarda.
 5. **Prueba:** ve a **Ventas → Pedidos**, abre un pedido de un cliente con nivel y pulsa ⚙ → **Imprimir** (**Presupuesto en PDF** o **Presupuesto / Pedido**; el bloque sale en ambos).
    - Para una vista previa rápida en el navegador sin descargar el PDF, puedes abrir `http://localhost:8069/report/html/sale.report_saleorder/ID_DEL_PEDIDO` (sustituyendo `ID_DEL_PEDIDO` por el parámetro `id` de la URL del pedido, no por la referencia `S000xx`).
    - **Para la entrega:** las dos capturas de informes de distinto nivel deben tomarse abriendo los PDF descargados. Si tarda en descargarse, pulsa Imprimir una sola vez y espera a que desaparezca *Cargando*.
 
-![Bloque Club RetroByte en el pedido S00003 de un cliente Oro](UT04-A2-img/09-informe-presupuesto-club.jpg)
+![Bloque Club RetroByte en el pedido S00003 de un cliente Oro](./ut04-a2-img/09-informe-presupuesto-club.jpg)
 
 6. Imprime también un presupuesto de un cliente **sin** nivel calculado (o de nivel Bronce o Plata) y comprueba que el mensaje de cliente Oro no aparece.
 
@@ -423,7 +423,7 @@ Vamos a añadir al PDF de presupuestos y pedidos un aviso con el nivel del clien
 1. Ve a **Aplicaciones**, quita el filtro **Aplicaciones** del buscador, escribe `Tableros` y pulsa Intro.
 2. En la tarjeta **Tableros** (`board`), pulsa **Activar** (si ya aparece instalado, pasa al paso 5.2).
 
-![Módulo Tableros en Aplicaciones](UT04-A2-img/10-modulo-tableros.jpg)
+![Módulo Tableros en Aplicaciones](./ut04-a2-img/10-modulo-tableros.jpg)
 
 3. **Vuelve a activar el modo desarrollador:** tras instalar un módulo, Odoo recarga la interfaz sin `?debug=1`. Entra de nuevo en `http://localhost:8069/web?debug=1`.
 
@@ -439,7 +439,7 @@ Vamos a añadir al PDF de presupuestos y pedidos un aviso con el nivel del clien
 
 > Al pulsar **Añadir**, el submenú se queda abierto: no vuelvas a pulsarlo o duplicarás el elemento. Haz clic fuera para cerrarlo.
 
-![Engranaje ⚙ → Tablero → Añadir a mi tablero](UT04-A2-img/11-anadir-a-mi-tablero.jpg)
+![Engranaje ⚙ → Tablero → Añadir a mi tablero](./ut04-a2-img/11-anadir-a-mi-tablero.jpg)
 
 #### 5.3. Elemento 2: KPI «Total ventas confirmadas»
 
@@ -459,7 +459,7 @@ Vamos a añadir al PDF de presupuestos y pedidos un aviso con el nivel del clien
 
    *(Con modo desarrollador activo también verás un cuadro de código debajo de la regla donde puedes pegar `[("x_rb_nivel_club", "!=", False)]`).*
 
-   ![Filtro personalizado «Nivel Club RetroByte está definido»](UT04-A2-img/11b-filtro-nivel-definido.jpg)
+   ![Filtro personalizado «Nivel Club RetroByte está definido»](./ut04-a2-img/11b-filtro-nivel-definido.jpg)
 
 3. Abre otra vez el desplegable y, en **Agrupar por → Añadir grupo personalizado**, elige **Nivel Club RetroByte**.
 4. Engranaje ⚙ → **Tablero**. Borra el nombre propuesto (*Contactos*), escribe `Clientes por nivel Club` y pulsa **Añadir** una sola vez.
@@ -470,7 +470,7 @@ Vamos a añadir al PDF de presupuestos y pedidos un aviso con el nivel del clien
 2. Pulsa **Cambiar diseño** y elige **dos columnas iguales**.
 3. Arrastra cada bloque por su título para organizarlos (por ejemplo: lista y KPI en una columna, y el gráfico en la otra).
 
-![Mi tablero con los tres elementos](UT04-A2-img/12-mi-tablero.jpg)
+![Mi tablero con los tres elementos](./ut04-a2-img/12-mi-tablero.jpg)
 
 Antes de continuar, comprueba que tienes **exactamente tres bloques** (si sobra alguno duplicado, elimínalo con su ✕). Los elementos del tablero son vistas vivas que se recalculan solas cada vez que abres el tablero.
 
@@ -524,7 +524,7 @@ Usaremos un *webhook*: al lanzar la acción, Odoo envía por HTTP un mensaje JSO
 
    Comprueba en **Carga efectiva de ejemplo** (a la derecha) que aparecen exactamente esas cuatro claves.
 
-![URL y campos del webhook](UT04-A2-img/13-webhook-url-campos.png)
+![URL y campos del webhook](./ut04-a2-img/13-webhook-url-campos.png)
 
 6. Guarda y pulsa **Crear acción contextual**.
 
@@ -571,7 +571,7 @@ Esta prueba demuestra que todas las adaptaciones funcionan juntas:
 3. Vuelve a abrir el cliente: el nivel **sigue siendo Bronce** porque el recálculo se ejecuta bajo demanda o por la noche.
 4. Pulsa **Calcular nivel Club**. El cliente pasa a **Plata** con el nuevo total:
 
-![Tienda Pixel Canarias SL pasa a nivel Plata (217,80 €)](UT04-A2-img/14-cliente-pasa-a-plata.jpg)
+![Tienda Pixel Canarias SL pasa a nivel Plata (217,80 €)](./ut04-a2-img/14-cliente-pasa-a-plata.jpg)
 
 5. Imprime el pedido nuevo y comprueba que el bloque del Club muestra **Plata** y **no** muestra el mensaje de cliente Oro.
 6. Con el receptor en marcha, pulsa ⚙ **Acciones → Enviar al sistema de fidelización** y comprueba que `socios_club.csv` añade una línea nueva con el nivel `plata` y el total actualizado.
@@ -579,7 +579,7 @@ Esta prueba demuestra que todas las adaptaciones funcionan juntas:
    - el KPI suma el nuevo pedido;
    - en la lista, *Bronce* tiene un cliente menos y aparece el grupo *Plata* con *Tienda Pixel Canarias SL*.
 
-![Tablero actualizado tras el pedido nuevo](UT04-A2-img/15-tablero-actualizado.jpg)
+![Tablero actualizado tras el pedido nuevo](./ut04-a2-img/15-tablero-actualizado.jpg)
 
 8. Responde en tu documento: **¿qué tendrías que añadir para que el nivel se recalculase en el mismo momento en que se confirma un pedido, sin esperar a la acción planificada?** No hace falta que lo implementes.
 
