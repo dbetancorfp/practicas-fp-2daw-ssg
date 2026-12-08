@@ -69,7 +69,7 @@ Practicar la creación y clasificación de terceros, productos, servicios y alma
 
 # 6. Material proporcionado al alumnado
 
-- **Instalación de Odoo **versión gratuita.****
+- **Instalación de Odoo versión gratuita.**
 
 # 7. Entrega
 
@@ -116,8 +116,6 @@ Practicar la creación y clasificación de terceros, productos, servicios y alma
 </tr>
 </tbody>
 </table>
-
-****
 
 |                        |                          |                             |                             |                   |                  |
 |------------------------|--------------------------|-----------------------------|-----------------------------|-------------------|------------------|

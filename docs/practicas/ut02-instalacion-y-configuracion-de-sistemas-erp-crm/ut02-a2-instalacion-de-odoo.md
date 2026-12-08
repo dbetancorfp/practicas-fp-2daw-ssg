@@ -28,7 +28,7 @@ El objetivo es instalar y verificar el ERP comprobando su funcionamiento en dos 
 1.  **Configuración Monopuesto:** Acceso local desde el propio servidor.
 2.  **Arquitectura Cliente/Servidor:** Acceso remoto desde el equipo anfitrión hacia la máquina virtual.
 
-**NOTA: Si ya tienes la máquina virtual con Linux Mint solo tienes que comprobar que está instalado Guest Additions. Si no lo está instalalo ****(Paso 4)****. Una vez hecho ve a la Fase 2. En caso de no tener la máquina sigue los pasos siguientes.**
+**NOTA: Si ya tienes la máquina virtual con Linux Mint solo tienes que comprobar que está instalado Guest Additions. Si no lo está instalalo (Paso 4). Una vez hecho ve a la Fase 2. En caso de no tener la máquina sigue los pasos siguientes.**
 
 # 5. Enunciado de la actividad
 Deja evidencias gráficas de cada punto conseguido. Imagen gráfica (captura) que sea legible.
@@ -90,7 +90,7 @@ Deja evidencias gráficas de cada punto conseguido. Imagen gráfica (captura) qu
 
     - **Idioma:** Selecciona *Español* y pulsa *Continuar*.
 
-    - **Disposición del teclado:** Selecciona *Español* y prueba escribir símbolos como **@** o **\#** en la casilla de comprobación.
+    - **Disposición del teclado:** Selecciona *Español* y prueba escribir símbolos como `@` o `#` en la casilla de comprobación.
 
     - **Códecs multimedia:** Marca la casilla *Instalar códecs multimedia* y pulsa *Continuar*.
 
@@ -160,13 +160,17 @@ Siguiendo las recomendaciones de la [Documentación Oficial de Odoo sobre paquet
 
 ### Paso 1: Instalación del motor de base de datos
 
-* *sudo apt install -y postgresql**
+```bash
+sudo apt install -y postgresql
+```
 
 ### Paso 2: Verificación del servicio
 
-* *sudo systemctl status postgresql**
+```bash
+sudo systemctl status postgresql
+```
 
-* Asegúrate de que aparece en estado *active (running)*. Presiona *q* para salir.*
+* Asegúrate de que aparece en estado *active (running)*. Presiona *q* para salir.
 
 ## FASE 4: Instalación de Odoo
 
@@ -176,7 +180,9 @@ Aplicaremos la **instalación por paquete (.deb)** utilizando el repositorio ofi
 
 Odoo requiere el motor *wkhtmltopdf* para exportar informes e impresiones a formato PDF.
 
-* *sudo apt install -y wkhtmltopdf**
+```bash
+sudo apt install -y wkhtmltopdf
+```
 
 ### Paso 2: Configuración del repositorio oficial e instalación de Odoo
 
@@ -211,7 +217,9 @@ En las instalaciones por paquete **.deb**, el archivo de configuración se crea 
 
 1.  En la terminal, abre el archivo con el editor de texto **nano** ejecutando:
 
-** sudo nano /etc/odoo/odoo.conf**
+```bash
+sudo nano /etc/odoo/odoo.conf
+```
 
 1.  *(Escribe tu contraseña de Linux Mint y pulsa *Enter*).*
 
@@ -239,7 +247,7 @@ En las instalaciones por paquete **.deb**, el archivo de configuración se crea 
 
     - *Ejemplo final de la línea:* **admin_passwd = ClaveMaestraOdoo2026**
 
-5.  **Guardar y salir del editor ******nano******:**
+5.  **Guardar y salir del editor nano:**
 
     - Pulsa la combinación de teclas **Ctrl + O** y luego la tecla **Enter** (esto guarda los cambios).
     - Pulsa la combinación de teclas **Ctrl + X** (esto cierra el editor y te devuelve a la terminal).
@@ -254,9 +262,9 @@ Cada vez que modificas el archivo **odoo.conf**, debes reiniciar el servicio par
 
 3.  ¿Qué debes ver en pantalla?
 
-    - Busca una línea que ponga ****Active: active (running)**** (suele aparecer con un punto verde).
+    - Busca una línea que ponga **Active: active (running)** (suele aparecer con un punto verde).
     - Si aparece **active (running)**, ¡todo va perfecto!
-    - Para salir de la pantalla de estado y volver a la terminal, pulsa la tecla ****q****.
+    - Para salir de la pantalla de estado y volver a la terminal, pulsa la tecla **q**.
 
 4.  *(Opcional)* Asegúrate de que Odoo se inicie automáticamente cada vez que enciendas la máquina virtual: **sudo systemctl enable odoo**
 
@@ -269,7 +277,7 @@ Odoo utiliza por defecto el puerto **8069**.
 2.  En la barra de direcciones de arriba, escribe una de estas dos opciones y pulsa **Enter**:
 
     - Si estás en el navegador **de la máquina virtual**: **http://localhost:8069**
-    - Si estás en el navegador **de tu PC real**: **http://TU_DIRECCION_IP:8069** *(reemplaza *TU_DIRECCION_IP* por la que anotaste en el Paso 1, ej: *\[http://192.168.1.45:8069\](**[**http://192.168.1.45:8069**](http://192.168.1.45:8069/)**)*)*.
+    - Si estás en el navegador **de tu PC real**: `http://TU_DIRECCION_IP:8069` *(reemplaza `TU_DIRECCION_IP` por la que anotaste en el Paso 1; ej.: `http://192.168.1.45:8069`)*.
 
 ### Paso Final: Creación de la Base de Datos Inicial
 
@@ -318,7 +326,6 @@ Cuando termine el proceso, el sistema te redirigirá automáticamente al **Panel
 | b\) Realiza diferentes tipos de instalaciones               | Completa y verifica las modalidades monopuesto y cliente/servidor, distinguiendo sus componentes y aportando evidencias funcionales claras de ambas. (1,25 puntos)                                                                                                                  | Completa ambas modalidades con funcionamiento correcto, pero la documentación o alguna comprobación es parcial. (0,88 puntos)                                                                              | Solo una modalidad queda operativa o la segunda no se diferencia/verifica suficientemente. (0,63 puntos)                                                                        | No completa una instalación funcional ni evidencia dos modalidades de instalación. (0 puntos)                  |
 
 Penalización por retraso:
-
 
 |                        |                          |                             |                             |                   |                  |
 |------------------------|--------------------------|-----------------------------|-----------------------------|-------------------|------------------|
