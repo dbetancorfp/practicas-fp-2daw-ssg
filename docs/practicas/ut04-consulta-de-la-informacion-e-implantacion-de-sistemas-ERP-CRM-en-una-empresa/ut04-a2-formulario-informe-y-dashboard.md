@@ -160,7 +160,7 @@ Para que tu respuesta esté completa, debes comentar obligatoriamente estos **tr
    El **Valor** es lo que se guarda en la base de datos y el **Nombre** es lo que ve el usuario.
 5. Guarda con el icono de la nube ☁.
 
-![Campo x_rb_nivel_club creado sobre el modelo Contacto](./UT04-A2-img/01-campo-nivel-club.jpg)
+![Campo x_rb_nivel_club creado sobre el modelo Contacto](./ut04-a2-img/01-campo-nivel-club.jpg)
 
 > **Nota sobre la captura:** en la imagen de referencia la casilla **Copiado** aparece marcada; recuerda dejarla **desmarcada**. Además, ten en cuenta que Odoo obliga a que todos los campos creados desde la interfaz empiecen por `x_`.
 
