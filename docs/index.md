@@ -27,3 +27,4 @@
 
     - [UT05-A1 - Modificación de modulos](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a1-modificacion-de-modulo.md) · [Descargar PDF](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a1-modificacion-de-modulo.pdf)
     - [UT05-A2 - Guía paso a paso: módulo "Gestión de Tareas" en Odoo 17](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a2-guia-gestion-tareas.md) · [Descargar PDF](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a2-guia-gestion-tareas.pdf)
+    - [UT05-A3 - Mejorando el módulo Gestión de Tareas](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a3-mejorando-el-modulo-gestion-de-tareas.md) · [Descargar PDF](practicas/ut05-desarrollo-de-componentes-para-un-sistema-erp-crm/ut05-a3-mejorando-el-modulo-gestion-de-tareas.pdf)
